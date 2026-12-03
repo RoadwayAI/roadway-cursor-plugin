@@ -1,0 +1,15 @@
+{
+  "name": "roadway",
+  "displayName": "Roadway",
+  "version": "1.0.0",
+  "description": "Ask Roadway's AI Coworkers about campaign performance, full-funnel metrics, CAC and payback, grounded in your own marketing data",
+  "author": { "name": "RoadwayAI, Inc.", "email": "contact@roadwayai.com" },
+  "homepage": "https://www.roadwayai.com",
+  "repository": "https://github.com/RoadwayAI/roadway-cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": ["roadway", "marketing", "analytics", "advertising", "performance-marketing", "attribution", "google-ads", "meta-ads", "mcp"],
+  "category": "integrations",
+  "tags": ["roadway", "marketing", "analytics", "advertising", "mcp"],
+  "mcpServers": "./mcp.json"
+}
