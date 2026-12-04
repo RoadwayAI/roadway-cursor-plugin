@@ -2,7 +2,10 @@
   "mcpServers": {
     "roadway": {
       "type": "http",
-      "url": "https://production.api.roadwayai.com/mcp"
+      "url": "https://production.api.roadwayai.com/mcp",
+      "auth": {
+        "CLIENT_ID": "https://cursor.com/oauth/mcp-client.json"
+      }
     }
   }
 }
