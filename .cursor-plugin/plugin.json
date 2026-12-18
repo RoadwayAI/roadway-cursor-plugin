@@ -2,7 +2,7 @@
   "name": "roadway",
   "displayName": "Roadway",
   "version": "1.0.0",
-  "description": "Ask Roadway's AI Coworkers about campaign performance, full-funnel metrics, CAC and payback, grounded in your own marketing data",
+  "description": "Ask Roadway's AI Coworker to build and manage performance marketing campaigns for your team.",
   "author": { "name": "RoadwayAI, Inc.", "email": "contact@roadwayai.com" },
   "homepage": "https://www.roadwayai.com",
   "repository": "https://github.com/RoadwayAI/roadway-cursor-plugin",
